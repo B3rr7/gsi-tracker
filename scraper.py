@@ -10,6 +10,7 @@ HEADERS = {
 if GITHUB_TOKEN:
     HEADERS["Authorization"] = f"Bearer {GITHUB_TOKEN}"
 
+# এই লাইনটি ঠিক করা হয়েছে (https://github.com)
 URL = "https://github.com"
 PARAMS = {
     "q": 'topic:gsi OR "Generic System Image" OR "treble_experimentations"',
