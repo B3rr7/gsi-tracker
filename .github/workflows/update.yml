@@ -1,36 +1,38 @@
-name: Update GSI Projects
+name: Auto Update GSI Tracker
 
 on:
   schedule:
-    - cron: '0 */12 * * *'
-  workflow_dispatch:
+    - cron: "0 */12 * * *" # প্রতি ১২ ঘণ্টা পরপর চলবে
+  workflow_dispatch: # চাইলে গিটহাব অ্যাকশন পেজ থেকে ম্যানুয়ালি রান করা যাবে
 
 permissions:
-  contents: write
+  contents: write # বিল্ট-ইন টোকেন দিয়ে পুশ করার পারমিশন
 
 jobs:
-  build:
+  update-repos:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v3
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - name: Setup Python
+        uses: actions/setup-python@v4
         with:
-          python-version: '3.11'
+          python-version: "3.10"
 
       - name: Install dependencies
         run: pip install requests
 
-      - name: Run GSI scraper
+      - name: Run Scraper Script
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scraper.py
 
-      - name: Commit and push updated JSON
+      - name: Commit and Push if changed
         run: |
-          git config --local user.email "41898282+github-actions[bot]@https://github.com"
-          git config --local user.name "github-actions[bot]"
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add repos.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update GSI list" && git push)
+          # যদি নতুন কোনো ডেটা থাকে, তবেই কমিট করবে
+          git commit -m "Auto-update GSI and Treble repos [skip ci]" || echo "No changes to commit"
+          git push
