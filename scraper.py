@@ -2,28 +2,27 @@ import requests
 import json
 import os
 
-# GitHub Search API - GSI এবং Treble রিলেটেড প্রজেক্ট খোঁজার জন্য
-SEARCH_URL = "https://api.github.com/search/repositories"
-QUERY = "GSI OR treble OR phhusson in:name,description"
+# শুধুমাত্র অ্যান্ড্রয়েড GSI ও Treble সম্পর্কিত সুনির্দিষ্ট কিওয়ার্ড এবং পপুলার ডেভেলপারদের নাম
+QUERY = 'topic:gsi OR topic:project-treble OR "Generic System Image" OR "phhusson" OR "treble_build_aosp" OR "AndyYan"'
 
 headers = {
     "Accept": "application/vnd.github.v3+json"
 }
 
-# রেট লিমিট এড়াতে GITHUB_TOKEN ব্যবহার করা হচ্ছে
 token = os.getenv("GITHUB_TOKEN")
 if token:
     headers["Authorization"] = f"token {token}"
 
+# আসল রমগুলো পাওয়ার জন্য সবচেয়ে পপুলার (Top Stars) প্রজেক্টগুলো ফেচ করবো
 params = {
     "q": QUERY,
-    "sort": "updated",  # সবচেয়ে নতুন আপডেট হওয়া প্রজেক্ট আগে আসবে
+    "sort": "stars",
     "order": "desc",
-    "per_page": 60      # একবারে ৬০টি প্রজেক্ট আনবে (প্রয়োজনে বাড়াতে পারেন)
+    "per_page": 100 
 }
 
 try:
-    response = requests.get(SEARCH_URL, headers=headers, params=params)
+    response = requests.get("https://api.github.com/search/repositories", headers=headers, params=params)
     response.raise_for_status()
     data = response.json()
     
@@ -39,11 +38,13 @@ try:
             "releases_url": item["html_url"] + "/releases"
         })
 
-    # JSON ফাইলে ডেটা সেভ করা
+    # ফেচ করা আসল প্রজেক্টগুলোকে লেটেস্ট আপডেটের সময় (Date) অনুযায়ী সাজানো হচ্ছে
+    repos.sort(key=lambda x: x["updated_at"], reverse=True)
+
     with open("repos.json", "w", encoding="utf-8") as f:
         json.dump(repos, f, indent=4, ensure_ascii=False)
         
-    print(f"Successfully saved {len(repos)} repositories to repos.json")
+    print(f"Successfully saved {len(repos)} authentic GSI repositories to repos.json")
 
 except Exception as e:
     print(f"Error fetching data: {e}")
