@@ -1,41 +1,49 @@
-import os
-import json
 import requests
+import json
+import os
 
-GITHUB_TOKEN = os.getenv("GITHUB_TOKEN")
-HEADERS = {
-    "Accept": "application/vnd.github+json",
-    "X-GitHub-Api-Version": "2022-11-28"
+# GitHub Search API - GSI এবং Treble রিলেটেড প্রজেক্ট খোঁজার জন্য
+SEARCH_URL = "https://api.github.com/search/repositories"
+QUERY = "GSI OR treble OR phhusson in:name,description"
+
+headers = {
+    "Accept": "application/vnd.github.v3+json"
 }
-if GITHUB_TOKEN:
-    HEADERS["Authorization"] = f"Bearer {GITHUB_TOKEN}"
 
-# এই লাইনটি ঠিক করা হয়েছে (https://github.com)
-URL = "https://github.com"
-PARAMS = {
-    "q": 'topic:gsi OR "Generic System Image" OR "treble_experimentations"',
-    "sort": "updated",
+# রেট লিমিট এড়াতে GITHUB_TOKEN ব্যবহার করা হচ্ছে
+token = os.getenv("GITHUB_TOKEN")
+if token:
+    headers["Authorization"] = f"token {token}"
+
+params = {
+    "q": QUERY,
+    "sort": "updated",  # সবচেয়ে নতুন আপডেট হওয়া প্রজেক্ট আগে আসবে
     "order": "desc",
-    "per_page": 50
+    "per_page": 60      # একবারে ৬০টি প্রজেক্ট আনবে (প্রয়োজনে বাড়াতে পারেন)
 }
 
-response = requests.get(URL, headers=HEADERS, params=PARAMS, timeout=15)
-response.raise_for_status()
-data = response.json()
+try:
+    response = requests.get(SEARCH_URL, headers=headers, params=params)
+    response.raise_for_status()
+    data = response.json()
+    
+    repos = []
+    for item in data.get("items", []):
+        repos.append({
+            "name": item["name"],
+            "full_name": item["full_name"],
+            "description": item["description"],
+            "stars": item["stargazers_count"],
+            "updated_at": item["updated_at"],
+            "url": item["html_url"],
+            "releases_url": item["html_url"] + "/releases"
+        })
 
-projects = []
-for item in data.get("items", []):
-    projects.append({
-        "name": item["full_name"],
-        "url": item["html_url"],
-        "releases_url": f"{item['html_url']}/releases",
-        "description": item["description"] or "No description provided.",
-        "stars": item["stargazers_count"],
-        "updated_at": item["updated_at"][:10],
-        "topics": item.get("topics", [])[:5]
-    })
+    # JSON ফাইলে ডেটা সেভ করা
+    with open("repos.json", "w", encoding="utf-8") as f:
+        json.dump(repos, f, indent=4, ensure_ascii=False)
+        
+    print(f"Successfully saved {len(repos)} repositories to repos.json")
 
-with open("repos.json", "w", encoding="utf-8") as f:
-    json.dump(projects, f, indent=2)
-
-print(f"Saved {len(projects)} GSI projects to repos.json")
+except Exception as e:
+    print(f"Error fetching data: {e}")
