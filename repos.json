@@ -1,525 +1,39 @@
 [
     {
-        "name": "Twinz",
-        "full_name": "GreasyCratez/Twinz",
-        "description": "Two-channel overdrive with treble booster for Akai MPC standalone. VST2, MPC OS 3.10.1+.",
-        "stars": 0,
-        "updated_at": "2026-12-07T00:45:29Z",
-        "url": "https://github.com/GreasyCratez/Twinz",
-        "releases_url": "https://github.com/GreasyCratez/Twinz/releases"
+        "name": "mysticgsi",
+        "full_name": "MysticGSI/mysticgsi",
+        "description": "A tool to build a Generic System Image from (almost) any stock firmware",
+        "stars": 294,
+        "updated_at": "2026-12-06T14:42:04Z",
+        "url": "https://github.com/MysticGSI/mysticgsi",
+        "releases_url": "https://github.com/MysticGSI/mysticgsi/releases"
     },
     {
-        "name": "Circulant-Weighing-Matrices",
-        "full_name": "Generalised-Superintelligence/Circulant-Weighing-Matrices",
-        "description": "Checkers and data for GSI-R-0005 and GSI-R-0023: proper circulant weighing matrices",
-        "stars": 0,
-        "updated_at": "2026-12-07T05:35:16Z",
-        "url": "https://github.com/Generalised-Superintelligence/Circulant-Weighing-Matrices",
-        "releases_url": "https://github.com/Generalised-Superintelligence/Circulant-Weighing-Matrices/releases"
+        "name": "Treble-Info",
+        "full_name": "muhammadbahaa2001/Treble-Info",
+        "description": "TrebleInfo is an Android app that shows whether your device supports Project Treble (aka GSI, or Generic System Images), dynamic partitions, and seamless updates. It's great for quickly checking compatibility for custom ROMs.",
+        "stars": 25,
+        "updated_at": "2026-12-02T11:05:52Z",
+        "url": "https://github.com/muhammadbahaa2001/Treble-Info",
+        "releases_url": "https://github.com/muhammadbahaa2001/Treble-Info/releases"
     },
     {
-        "name": "Difference-Sets-Small-Groups",
-        "full_name": "Generalised-Superintelligence/Difference-Sets-Small-Groups",
-        "description": "Checker and data for GSI-R-0022: difference sets in the groups of order below 100 and of order 100",
-        "stars": 0,
-        "updated_at": "2026-12-07T05:35:10Z",
-        "url": "https://github.com/Generalised-Superintelligence/Difference-Sets-Small-Groups",
-        "releases_url": "https://github.com/Generalised-Superintelligence/Difference-Sets-Small-Groups/releases"
+        "name": "super-patch-action",
+        "full_name": "MizProject/super-patch-action",
+        "description": " An Online Tool (using GitHub Actions) to inject Generic System image to the super.img for your Android device if Android Fastbootd fails to flash your device.",
+        "stars": 16,
+        "updated_at": "2026-11-29T06:31:52Z",
+        "url": "https://github.com/MizProject/super-patch-action",
+        "releases_url": "https://github.com/MizProject/super-patch-action/releases"
     },
     {
-        "name": "Partial-Difference-Sets",
-        "full_name": "Generalised-Superintelligence/Partial-Difference-Sets",
-        "description": "Checker and data for GSI-R-0021: regular partial difference sets in Frobenius groups",
-        "stars": 0,
-        "updated_at": "2026-12-07T05:35:03Z",
-        "url": "https://github.com/Generalised-Superintelligence/Partial-Difference-Sets",
-        "releases_url": "https://github.com/Generalised-Superintelligence/Partial-Difference-Sets/releases"
-    },
-    {
-        "name": "gsi-tracker",
-        "full_name": "B3rr7/gsi-tracker",
-        "description": null,
-        "stars": 0,
-        "updated_at": "2026-12-07T05:34:57Z",
-        "url": "https://github.com/B3rr7/gsi-tracker",
-        "releases_url": "https://github.com/B3rr7/gsi-tracker/releases"
-    },
-    {
-        "name": "Cyclic-Difference-Sets",
-        "full_name": "Generalised-Superintelligence/Cyclic-Difference-Sets",
-        "description": "Checkers and data for GSI-R-0004, GSI-R-0012 and GSI-R-0020: cyclic difference sets and cyclic relative difference sets",
-        "stars": 0,
-        "updated_at": "2026-12-07T05:34:56Z",
-        "url": "https://github.com/Generalised-Superintelligence/Cyclic-Difference-Sets",
-        "releases_url": "https://github.com/Generalised-Superintelligence/Cyclic-Difference-Sets/releases"
-    },
-    {
-        "name": "Gsign",
-        "full_name": "thekolli-tech/Gsign",
-        "description": "Multi-tenant SaaS digital agreement and e-signature platform (Next.js/React/TS, NestJS, PostgreSQL, Redis/BullMQ) for templates, secure signing links, basic e-signatures and verified eSign/DSC workflows, PDFs, payment receipts, audit logs, and tenant isolation.",
-        "stars": 1,
-        "updated_at": "2026-12-01T16:42:01Z",
-        "url": "https://github.com/thekolli-tech/Gsign",
-        "releases_url": "https://github.com/thekolli-tech/Gsign/releases"
-    },
-    {
-        "name": "gsi-status",
-        "full_name": "GlasStrack/gsi-status",
-        "description": null,
-        "stars": 0,
-        "updated_at": "2026-11-12T05:46:44Z",
-        "url": "https://github.com/GlasStrack/gsi-status",
-        "releases_url": "https://github.com/GlasStrack/gsi-status/releases"
-    },
-    {
-        "name": "ZeroDroid",
-        "full_name": "msmt2018/ZeroDroid",
-        "description": "Supporting the GSI universal system's Android virtual machine, it provides an independent Android operating environment on mobile phones. It can be used to experience new systems and manage applications and data separately",
-        "stars": 0,
-        "updated_at": "2026-11-14T11:52:25Z",
-        "url": "https://github.com/msmt2018/ZeroDroid",
-        "releases_url": "https://github.com/msmt2018/ZeroDroid/releases"
-    },
-    {
-        "name": "a50s-root",
-        "full_name": "GanishaMGN/a50s-root",
-        "description": "Root permanen Magisk Samsung Galaxy A50s (SM-A507FN): kernel initramfs, GSI crDroid, panduan lengkap dari firmware stok.",
-        "stars": 0,
-        "updated_at": "2026-12-03T13:45:04Z",
-        "url": "https://github.com/GanishaMGN/a50s-root",
-        "releases_url": "https://github.com/GanishaMGN/a50s-root/releases"
-    },
-    {
-        "name": "midway-of-madness",
-        "full_name": "JOA0O/midway-of-madness",
-        "description": "ota 2「迷乱奇境 (Midway of Madness)」PvE 构筑、原位透明星标、核心装备合成树与实时伤害统计助手 | 100% VAC-safe overlay, crafting tree HUD & DPS meter via official GSI + Windows OCR.",
-        "stars": 0,
-        "updated_at": "2026-12-07T03:23:02Z",
-        "url": "https://github.com/JOA0O/midway-of-madness",
-        "releases_url": "https://github.com/JOA0O/midway-of-madness/releases"
-    },
-    {
-        "name": "Dota2GSI.Net",
-        "full_name": "idealhs/Dota2GSI.Net",
-        "description": "Modern, Native AOT-ready, performance-focused .NET library for Dota 2 Game State Integration.",
-        "stars": 0,
-        "updated_at": "2026-09-06T15:01:11Z",
-        "url": "https://github.com/idealhs/Dota2GSI.Net",
-        "releases_url": "https://github.com/idealhs/Dota2GSI.Net/releases"
-    },
-    {
-        "name": "GSI-operations",
-        "full_name": "georgeficken-cpu/GSI-operations",
-        "description": null,
-        "stars": 0,
-        "updated_at": "2026-12-07T02:58:30Z",
-        "url": "https://github.com/georgeficken-cpu/GSI-operations",
-        "releases_url": "https://github.com/georgeficken-cpu/GSI-operations/releases"
-    },
-    {
-        "name": "gsis-web",
-        "full_name": "Lordmint/gsis-web",
-        "description": "Public GSIS dashboards (auto-published daily)",
-        "stars": 0,
-        "updated_at": "2026-11-12T02:49:34Z",
-        "url": "https://github.com/Lordmint/gsis-web",
-        "releases_url": "https://github.com/Lordmint/gsis-web/releases"
-    },
-    {
-        "name": "minitone",
-        "full_name": "akiraak/minitone",
-        "description": "Treble, Bass and Volume knobs for all audio on Windows 11 (system-wide tone control, custom APO)",
-        "stars": 0,
-        "updated_at": "2026-11-20T10:35:37Z",
-        "url": "https://github.com/akiraak/minitone",
-        "releases_url": "https://github.com/akiraak/minitone/releases"
-    },
-    {
-        "name": "PianoTutor",
-        "full_name": "bradhannah/PianoTutor",
-        "description": "A typing tutor for reading notes on the staff: treble and bass clef, real tunes, one static page",
-        "stars": 0,
-        "updated_at": "2026-12-07T01:19:06Z",
-        "url": "https://github.com/bradhannah/PianoTutor",
-        "releases_url": "https://github.com/bradhannah/PianoTutor/releases"
-    },
-    {
-        "name": "RMX3624-GKI-5.4-Kernel",
-        "full_name": "ZXCPZHatert-RedFox-Dev/RMX3624-GKI-5.4-Kernel",
-        "description": "🦊 Custom GKI 5.4 Kernel for Realme C30/C33 (RMX3624 / ums9230) with Native 4095 Brightness, KernelSU + SuSFS & A16/A17 GSI support",
-        "stars": 0,
-        "updated_at": "2026-12-06T10:32:03Z",
-        "url": "https://github.com/ZXCPZHatert-RedFox-Dev/RMX3624-GKI-5.4-Kernel",
-        "releases_url": "https://github.com/ZXCPZHatert-RedFox-Dev/RMX3624-GKI-5.4-Kernel/releases"
-    },
-    {
-        "name": "ol-gsi-vt-template",
-        "full_name": "cieloazul310/ol-gsi-vt-template",
-        "description": null,
-        "stars": 1,
-        "updated_at": "2026-10-26T21:55:41Z",
-        "url": "https://github.com/cieloazul310/ol-gsi-vt-template",
-        "releases_url": "https://github.com/cieloazul310/ol-gsi-vt-template/releases"
-    },
-    {
-        "name": "ol-gsi-vt",
-        "full_name": "cieloazul310/ol-gsi-vt",
-        "description": "国土地理院ベクトルタイルのOpenLayers用プリセット",
-        "stars": 2,
-        "updated_at": "2026-10-26T14:26:35Z",
-        "url": "https://github.com/cieloazul310/ol-gsi-vt",
-        "releases_url": "https://github.com/cieloazul310/ol-gsi-vt/releases"
-    },
-    {
-        "name": "Treble",
-        "full_name": "aditcher/Treble",
-        "description": "A Mac music player that plays one folder at a time. Download the app from Releases.",
-        "stars": 0,
-        "updated_at": "2026-12-05T18:41:43Z",
-        "url": "https://github.com/aditcher/Treble",
-        "releases_url": "https://github.com/aditcher/Treble/releases"
-    },
-    {
-        "name": "OGR-Data",
-        "full_name": "samuelsl27/OGR-Data",
-        "description": "Open-source rock and soil strength properties (OpenGeoRock Suite): generalized Hoek-Brown with GSI charts, Mohr-Coulomb, Barton-Bandis, Cam-Clay, NorSand; lab data fitting and calibration, element test simulation, USCS, materials database, Python API and MCP server. AGPL-3.0-or-later.",
-        "stars": 0,
-        "updated_at": "2026-12-03T17:49:56Z",
-        "url": "https://github.com/samuelsl27/OGR-Data",
-        "releases_url": "https://github.com/samuelsl27/OGR-Data/releases"
-    },
-    {
-        "name": "gsisinna",
-        "full_name": "gsisinna/gsisinna",
-        "description": null,
-        "stars": 0,
-        "updated_at": "2026-11-11T23:45:20Z",
-        "url": "https://github.com/gsisinna/gsisinna",
-        "releases_url": "https://github.com/gsisinna/gsisinna/releases"
-    },
-    {
-        "name": "treble_patches",
-        "full_name": "3Rr0rExE404/treble_patches",
-        "description": "Treble patches for LineageOS GSI",
-        "stars": 0,
-        "updated_at": "2026-12-05T09:46:22Z",
-        "url": "https://github.com/3Rr0rExE404/treble_patches",
-        "releases_url": "https://github.com/3Rr0rExE404/treble_patches/releases"
-    },
-    {
-        "name": "loi-vendor-a11",
-        "full_name": "LinageOniPhone/loi-vendor-a11",
-        "description": "Project Treble vendor partition, mainline Android HAL configs, VINTF manifest, and Rust vendor packager for booting LineageOS 24 GSIs on Apple A11 (iPhone X)",
-        "stars": 0,
-        "updated_at": "2026-12-06T10:47:48Z",
-        "url": "https://github.com/LinageOniPhone/loi-vendor-a11",
-        "releases_url": "https://github.com/LinageOniPhone/loi-vendor-a11/releases"
-    },
-    {
-        "name": "gsiocalendar",
-        "full_name": "Emoji2006/gsiocalendar",
-        "description": null,
-        "stars": 1,
-        "updated_at": "2026-11-09T10:52:52Z",
-        "url": "https://github.com/Emoji2006/gsiocalendar",
-        "releases_url": "https://github.com/Emoji2006/gsiocalendar/releases"
-    },
-    {
-        "name": "PRED_GSITM_Apprentissage_Contrastif_2026-27",
-        "full_name": "MSitam14/PRED_GSITM_Apprentissage_Contrastif_2026-27",
-        "description": null,
-        "stars": 0,
-        "updated_at": "2026-11-07T12:29:40Z",
-        "url": "https://github.com/MSitam14/PRED_GSITM_Apprentissage_Contrastif_2026-27",
-        "releases_url": "https://github.com/MSitam14/PRED_GSITM_Apprentissage_Contrastif_2026-27/releases"
-    },
-    {
-        "name": "jarvis-map-data",
-        "full_name": "raijin27-boop/jarvis-map-data",
-        "description": "JARVIS map data (OpenStreetMap, GSI)",
-        "stars": 0,
-        "updated_at": "2026-12-06T22:11:29Z",
-        "url": "https://github.com/raijin27-boop/jarvis-map-data",
-        "releases_url": "https://github.com/raijin27-boop/jarvis-map-data/releases"
-    },
-    {
-        "name": "km6charge",
-        "full_name": "Limonjil/km6charge",
-        "description": "Stock charging modes (super fast / smart / low temperature) for Tecno KM6 on GSI — Magisk, KernelSU or APatch",
-        "stars": 0,
-        "updated_at": "2026-12-06T21:08:41Z",
-        "url": "https://github.com/Limonjil/km6charge",
-        "releases_url": "https://github.com/Limonjil/km6charge/releases"
-    },
-    {
-        "name": "volte-mtk-fix",
-        "full_name": "Limonjil/volte-mtk-fix",
-        "description": "VoLTE/IMS auto-fix for MediaTek GSIs on Android 15+. Magisk / KernelSU / APatch.",
-        "stars": 0,
-        "updated_at": "2026-12-06T20:38:34Z",
-        "url": "https://github.com/Limonjil/volte-mtk-fix",
-        "releases_url": "https://github.com/Limonjil/volte-mtk-fix/releases"
-    },
-    {
-        "name": "gsi-website",
-        "full_name": "Green-Streets-Initiative/gsi-website",
-        "description": "Green Streets Initiative public website",
-        "stars": 0,
-        "updated_at": "2026-11-12T15:53:24Z",
-        "url": "https://github.com/Green-Streets-Initiative/gsi-website",
-        "releases_url": "https://github.com/Green-Streets-Initiative/gsi-website/releases"
-    },
-    {
-        "name": "note-garden",
-        "full_name": "pinky06080911/note-garden",
-        "description": "A playful, mobile-friendly note-reading game with eight treble and bass clef levels.",
-        "stars": 0,
-        "updated_at": "2026-12-06T16:42:24Z",
-        "url": "https://github.com/pinky06080911/note-garden",
-        "releases_url": "https://github.com/pinky06080911/note-garden/releases"
-    },
-    {
-        "name": "SabioOS",
-        "full_name": "fkalsasx/SabioOS",
-        "description": "SabioOS 1.0 Obsidian — Reproducible, zero-placebo, AMOLED Obsidian Android 14 TrebleDroid GSI (SELinux Enforcing)",
-        "stars": 0,
-        "updated_at": "2026-12-06T18:18:59Z",
-        "url": "https://github.com/fkalsasx/SabioOS",
-        "releases_url": "https://github.com/fkalsasx/SabioOS/releases"
-    },
-    {
-        "name": "ECE362-Audio-Visualizer",
-        "full_name": "hgs2007/ECE362-Audio-Visualizer",
-        "description": "Making an audio visualizer with the RP2350B. A microphone captures ambient sound for live waveforms and frequency bars on a screen. An RGB LED strip reacts to bass, midrange, and treble. Users can also adjust sensitivity, LED colors, and display modes. Settings persist after restarting, and the device runs independently without a computer.",
-        "stars": 0,
-        "updated_at": "2026-11-15T01:07:17Z",
-        "url": "https://github.com/hgs2007/ECE362-Audio-Visualizer",
-        "releases_url": "https://github.com/hgs2007/ECE362-Audio-Visualizer/releases"
-    },
-    {
-        "name": "gsim",
-        "full_name": "sam-hudson02/gsim",
-        "description": "Graphene quantum mechanics simulation code for my master's thesis. ",
-        "stars": 0,
-        "updated_at": "2026-12-06T15:15:26Z",
-        "url": "https://github.com/sam-hudson02/gsim",
-        "releases_url": "https://github.com/sam-hudson02/gsim/releases"
-    },
-    {
-        "name": "loi-cli",
-        "full_name": "LinageOniPhone/loi-cli",
-        "description": "Rust CLI, USB boot orchestrator, GSI packager, and recovery agent for booting LineageOS 24 / Android 17 GSIs on iPhone X (Apple A11)",
-        "stars": 0,
-        "updated_at": "2026-12-06T10:43:08Z",
-        "url": "https://github.com/LinageOniPhone/loi-cli",
-        "releases_url": "https://github.com/LinageOniPhone/loi-cli/releases"
-    },
-    {
-        "name": "quick_landscape_analysis_explorer",
-        "full_name": "raw-slnc/quick_landscape_analysis_explorer",
-        "description": "Creates portable terrain-analysis packages from a selected area and local or GSI DEM data.",
-        "stars": 0,
-        "updated_at": "2026-11-21T09:13:41Z",
-        "url": "https://github.com/raw-slnc/quick_landscape_analysis_explorer",
-        "releases_url": "https://github.com/raw-slnc/quick_landscape_analysis_explorer/releases"
-    },
-    {
-        "name": "layers-martin",
-        "full_name": "hfu/layers-martin",
-        "description": "Static Martin-compatible catalog generator from GSI layers.txt",
-        "stars": 2,
-        "updated_at": "2026-11-25T09:39:33Z",
-        "url": "https://github.com/hfu/layers-martin",
-        "releases_url": "https://github.com/hfu/layers-martin/releases"
-    },
-    {
-        "name": "servujatkot",
-        "full_name": "tenderi/servujatkot",
-        "description": "Casting tools for esports broadcasts: Dota 2 observer configs, GSI and OBS overlays",
-        "stars": 0,
-        "updated_at": "2026-10-29T22:56:21Z",
-        "url": "https://github.com/tenderi/servujatkot",
-        "releases_url": "https://github.com/tenderi/servujatkot/releases"
-    },
-    {
-        "name": "gsi-scout",
-        "full_name": "mcrimmins/gsi-scout",
-        "description": null,
-        "stars": 0,
-        "updated_at": "2026-09-21T22:13:54Z",
-        "url": "https://github.com/mcrimmins/gsi-scout",
-        "releases_url": "https://github.com/mcrimmins/gsi-scout/releases"
-    },
-    {
-        "name": "TaishanPi4M-LineageOS",
-        "full_name": "JasonYANG170/TaishanPi4M-LineageOS",
-        "description": "LineageOS 21 GSI packaging for the Taishan Pi 4M (RK3588).",
-        "stars": 0,
-        "updated_at": "2026-12-06T17:37:06Z",
-        "url": "https://github.com/JasonYANG170/TaishanPi4M-LineageOS",
-        "releases_url": "https://github.com/JasonYANG170/TaishanPi4M-LineageOS/releases"
-    },
-    {
-        "name": "GSIT_Assignments",
-        "full_name": "Ashu20-12/GSIT_Assignments",
-        "description": null,
-        "stars": 0,
-        "updated_at": "2026-11-11T18:21:58Z",
-        "url": "https://github.com/Ashu20-12/GSIT_Assignments",
-        "releases_url": "https://github.com/Ashu20-12/GSIT_Assignments/releases"
-    },
-    {
-        "name": "BnGsim.jl",
-        "full_name": "JuliaBnG/BnGsim.jl",
-        "description": "Simulation using BnG packages",
-        "stars": 2,
-        "updated_at": "2026-11-15T07:45:19Z",
-        "url": "https://github.com/JuliaBnG/BnGsim.jl",
-        "releases_url": "https://github.com/JuliaBnG/BnGsim.jl/releases"
-    },
-    {
-        "name": "FairyFlasherX",
-        "full_name": "arjunnnop-commits/FairyFlasherX",
-        "description": "Fairy Flasher X - Android USB OTG ADB, Fastboot, Payload & GSI Flasher",
-        "stars": 0,
-        "updated_at": "2026-12-06T12:09:32Z",
-        "url": "https://github.com/arjunnnop-commits/FairyFlasherX",
-        "releases_url": "https://github.com/arjunnnop-commits/FairyFlasherX/releases"
-    },
-    {
-        "name": "ICTD-Lab-GSI-Project-Frontend-",
-        "full_name": "bibek-totol/ICTD-Lab-GSI-Project-Frontend-",
-        "description": "Live Site",
-        "stars": 1,
-        "updated_at": "2026-10-30T18:06:41Z",
-        "url": "https://github.com/bibek-totol/ICTD-Lab-GSI-Project-Frontend-",
-        "releases_url": "https://github.com/bibek-totol/ICTD-Lab-GSI-Project-Frontend-/releases"
-    },
-    {
-        "name": "CultureGSite",
-        "full_name": "MikHub-dev/CultureGSite",
-        "description": null,
-        "stars": 0,
-        "updated_at": "2026-11-08T18:38:11Z",
-        "url": "https://github.com/MikHub-dev/CultureGSite",
-        "releases_url": "https://github.com/MikHub-dev/CultureGSite/releases"
-    },
-    {
-        "name": "Cuaderno-GSI",
-        "full_name": "AdriTN/Cuaderno-GSI",
-        "description": null,
-        "stars": 0,
-        "updated_at": "2026-11-05T14:50:14Z",
-        "url": "https://github.com/AdriTN/Cuaderno-GSI",
-        "releases_url": "https://github.com/AdriTN/Cuaderno-GSI/releases"
-    },
-    {
-        "name": "gsi",
-        "full_name": "rmkenv/gsi",
-        "description": "Electric Grid Stress Index Dashboard",
-        "stars": 0,
-        "updated_at": "2026-11-12T16:08:11Z",
-        "url": "https://github.com/rmkenv/gsi",
-        "releases_url": "https://github.com/rmkenv/gsi/releases"
-    },
-    {
-        "name": "Unisoc-GSI-VoLTE-Fix",
-        "full_name": "Black-Shadow-git/Unisoc-GSI-VoLTE-Fix",
-        "description": "Systemless VoLTE, ViLTE & Airplane-mode IMS auto re-registration fix for Unisoc devices running AOSP GSI ROMs (Android 14–17).",
-        "stars": 0,
-        "updated_at": "2026-12-06T15:24:12Z",
-        "url": "https://github.com/Black-Shadow-git/Unisoc-GSI-VoLTE-Fix",
-        "releases_url": "https://github.com/Black-Shadow-git/Unisoc-GSI-VoLTE-Fix/releases"
-    },
-    {
-        "name": "runcourse-data",
-        "full_name": "Okazaki0504/runcourse-data",
-        "description": "Running course data derived from OpenStreetMap (ODbL) and GSI elevation tiles",
-        "stars": 0,
-        "updated_at": "2026-12-03T09:04:20Z",
-        "url": "https://github.com/Okazaki0504/runcourse-data",
-        "releases_url": "https://github.com/Okazaki0504/runcourse-data/releases"
-    },
-    {
-        "name": "Treblearts-Studio",
-        "full_name": "nathanchew28/Treblearts-Studio",
-        "description": "A studio for music learning.",
-        "stars": 0,
-        "updated_at": "2026-11-27T06:21:23Z",
-        "url": "https://github.com/nathanchew28/Treblearts-Studio",
-        "releases_url": "https://github.com/nathanchew28/Treblearts-Studio/releases"
-    },
-    {
-        "name": "GSI734_G05_sobel_drone",
-        "full_name": "stevetelecom/GSI734_G05_sobel_drone",
-        "description": "GSI734 - Sobel sur CPU, GPU et accélérateur matériel (Verilog + SystemC) - Groupe G05",
-        "stars": 0,
-        "updated_at": "2026-12-01T20:12:54Z",
-        "url": "https://github.com/stevetelecom/GSI734_G05_sobel_drone",
-        "releases_url": "https://github.com/stevetelecom/GSI734_G05_sobel_drone/releases"
-    },
-    {
-        "name": "treble",
-        "full_name": "henrixapp/treble",
-        "description": "Treble is an opensource darts-counter.",
-        "stars": 0,
-        "updated_at": "2026-12-04T20:04:41Z",
-        "url": "https://github.com/henrixapp/treble",
-        "releases_url": "https://github.com/henrixapp/treble/releases"
-    },
-    {
-        "name": "vbmeta-patcher-easy",
-        "full_name": "nach0-bit/vbmeta-patcher-easy",
-        "description": "An open-source, automated script to disable Android Verified Boot (AVB) on modern MediaTek (MTK) devices for easy rooting and GSI flashing.",
-        "stars": 19,
-        "updated_at": "2026-12-06T02:46:29Z",
-        "url": "https://github.com/nach0-bit/vbmeta-patcher-easy",
-        "releases_url": "https://github.com/nach0-bit/vbmeta-patcher-easy/releases"
-    },
-    {
-        "name": "nrke-czyc-62un-85c8-2d1z-7k29-82nz-j586-1z3d-gsi8-mxg",
-        "full_name": "savannadowniefrea/nrke-czyc-62un-85c8-2d1z-7k29-82nz-j586-1z3d-gsi8-mxg",
-        "description": null,
-        "stars": 0,
-        "updated_at": "2026-12-06T13:30:33Z",
-        "url": "https://github.com/savannadowniefrea/nrke-czyc-62un-85c8-2d1z-7k29-82nz-j586-1z3d-gsi8-mxg",
-        "releases_url": "https://github.com/savannadowniefrea/nrke-czyc-62un-85c8-2d1z-7k29-82nz-j586-1z3d-gsi8-mxg/releases"
-    },
-    {
-        "name": "ASI-GSI-",
-        "full_name": "Siragudin/ASI-GSI-",
-        "description": "Global Innovation Protocols — ASI (AI Semantic Infrastructure) & GSI (Global Semantic Infrastructure). A new architectural layer for idea processing, semantic evaluation, and inter‑organizational interaction. Not a platform. Not a product. A protocol for the next stage of technological civilization.",
-        "stars": 0,
-        "updated_at": "2026-10-18T19:52:55Z",
-        "url": "https://github.com/Siragudin/ASI-GSI-",
-        "releases_url": "https://github.com/Siragudin/ASI-GSI-/releases"
-    },
-    {
-        "name": "gside",
-        "full_name": "indexofire/gside",
-        "description": "Genome Species Identification Engine",
-        "stars": 1,
-        "updated_at": "2026-11-12T03:56:14Z",
-        "url": "https://github.com/indexofire/gside",
-        "releases_url": "https://github.com/indexofire/gside/releases"
-    },
-    {
-        "name": "FUAP",
-        "full_name": "GSI-Sol/FUAP",
-        "description": null,
-        "stars": 0,
-        "updated_at": "2026-11-29T00:48:54Z",
-        "url": "https://github.com/GSI-Sol/FUAP",
-        "releases_url": "https://github.com/GSI-Sol/FUAP/releases"
-    },
-    {
-        "name": "android-studio-on-android",
-        "full_name": "ZXSZH12/android-studio-on-android",
-        "description": "手机上的安卓studio 可以通过此安装包运行安卓五至安卓17的gsi也可导入自定义版本运行任意安卓系统",
-        "stars": 3,
-        "updated_at": "2026-12-06T14:22:18Z",
-        "url": "https://github.com/ZXSZH12/android-studio-on-android",
-        "releases_url": "https://github.com/ZXSZH12/android-studio-on-android/releases"
+        "name": "DSU-Next",
+        "full_name": "OhMyDitzzy/DSU-Next",
+        "description": "Install a custom Generic System Image with Android's DSU feature",
+        "stars": 6,
+        "updated_at": "2026-11-27T19:19:24Z",
+        "url": "https://github.com/OhMyDitzzy/DSU-Next",
+        "releases_url": "https://github.com/OhMyDitzzy/DSU-Next/releases"
     },
     {
         "name": "BestGSI",
@@ -531,12 +45,57 @@
         "releases_url": "https://github.com/amintum/BestGSI/releases"
     },
     {
-        "name": "rotorfield",
-        "full_name": "MehulBandhu/rotorfield",
-        "description": "Magnetic navigation experiments for multirotors: GSI maps, simulations, sensor calibration, and flight data.",
-        "stars": 0,
-        "updated_at": "2026-12-05T17:50:50Z",
-        "url": "https://github.com/MehulBandhu/rotorfield",
-        "releases_url": "https://github.com/MehulBandhu/rotorfield/releases"
+        "name": "aosp-vanilla-gsi",
+        "full_name": "DarkMorpheus-pc/aosp-vanilla-gsi",
+        "description": "Android 17 (AOSP) Generic System Image (GSI) built from official Google sources.",
+        "stars": 5,
+        "updated_at": "2026-11-23T22:45:48Z",
+        "url": "https://github.com/DarkMorpheus-pc/aosp-vanilla-gsi",
+        "releases_url": "https://github.com/DarkMorpheus-pc/aosp-vanilla-gsi/releases"
+    },
+    {
+        "name": "BlacksmithOS",
+        "full_name": "Interested-Deving-1896/BlacksmithOS",
+        "description": "In essence, it's a collection of scripts and tools bundled together to simplify complex procedures for Android modding, such as:  Flashing custom software: Installing custom ROMs (like LineageOS), Generic System Images (GSIs), and other modifications.  Bypassing security: Disabling Factory Reset Protection (FRP) and Android Verified Boot(AVB)",
+        "stars": 8,
+        "updated_at": "2026-11-22T05:06:08Z",
+        "url": "https://github.com/Interested-Deving-1896/BlacksmithOS",
+        "releases_url": "https://github.com/Interested-Deving-1896/BlacksmithOS/releases"
+    },
+    {
+        "name": "Erfan-GSI",
+        "full_name": "tosasitill/Erfan-GSI",
+        "description": "A tool that utilizes actions to generate Generic System Images (GSIs).",
+        "stars": 11,
+        "updated_at": "2026-09-17T09:44:36Z",
+        "url": "https://github.com/tosasitill/Erfan-GSI",
+        "releases_url": "https://github.com/tosasitill/Erfan-GSI/releases"
+    },
+    {
+        "name": "treble_app",
+        "full_name": "phhusson/treble_app",
+        "description": "An app which will do various stuff for Treble ROMs",
+        "stars": 82,
+        "updated_at": "2026-09-17T05:10:50Z",
+        "url": "https://github.com/phhusson/treble_app",
+        "releases_url": "https://github.com/phhusson/treble_app/releases"
+    },
+    {
+        "name": "treble_app_own",
+        "full_name": "ChonDoit/treble_app_own",
+        "description": null,
+        "stars": 8,
+        "updated_at": "2026-08-11T21:36:13Z",
+        "url": "https://github.com/ChonDoit/treble_app_own",
+        "releases_url": "https://github.com/ChonDoit/treble_app_own/releases"
+    },
+    {
+        "name": "gsi-fixes-x6812",
+        "full_name": "AnshhSingh/gsi-fixes-x6812",
+        "description": "Module which fixes many issues with GSI (Generic System Image) for X6812/X6812B",
+        "stars": 6,
+        "updated_at": "2026-06-29T06:23:02Z",
+        "url": "https://github.com/AnshhSingh/gsi-fixes-x6812",
+        "releases_url": "https://github.com/AnshhSingh/gsi-fixes-x6812/releases"
     }
 ]
