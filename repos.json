@@ -3,8 +3,8 @@
         "name": "mysticgsi",
         "full_name": "MysticGSI/mysticgsi",
         "description": "A tool to build a Generic System Image from (almost) any stock firmware",
-        "stars": 298,
-        "updated_at": "2026-12-17T13:50:05Z",
+        "stars": 299,
+        "updated_at": "2026-12-19T21:20:00Z",
         "url": "https://github.com/MysticGSI/mysticgsi",
         "releases_url": "https://github.com/MysticGSI/mysticgsi/releases"
     },
