@@ -1,21 +1,21 @@
 [
     {
-        "name": "mysticgsi",
-        "full_name": "MysticGSI/mysticgsi",
-        "description": "A tool to build a Generic System Image from (almost) any stock firmware",
-        "stars": 301,
-        "updated_at": "2026-12-22T12:13:40Z",
-        "url": "https://github.com/MysticGSI/mysticgsi",
-        "releases_url": "https://github.com/MysticGSI/mysticgsi/releases"
-    },
-    {
         "name": "BestGSI",
         "full_name": "amintum/BestGSI",
         "description": "BestGSI is a Zero Bloat, custom Generic System Image (GSI) built for Project Treble compatible devices. ",
-        "stars": 18,
-        "updated_at": "2026-12-21T20:45:41Z",
+        "stars": 19,
+        "updated_at": "2026-12-23T13:11:05Z",
         "url": "https://github.com/amintum/BestGSI",
         "releases_url": "https://github.com/amintum/BestGSI/releases"
+    },
+    {
+        "name": "mysticgsi",
+        "full_name": "MysticGSI/mysticgsi",
+        "description": "A tool to build a Generic System Image from (almost) any stock firmware",
+        "stars": 302,
+        "updated_at": "2026-12-23T07:37:45Z",
+        "url": "https://github.com/MysticGSI/mysticgsi",
+        "releases_url": "https://github.com/MysticGSI/mysticgsi/releases"
     },
     {
         "name": "aosp-vanilla-gsi",
