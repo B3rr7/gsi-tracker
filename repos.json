@@ -3,10 +3,19 @@
         "name": "BestGSI",
         "full_name": "amintum/BestGSI",
         "description": "BestGSI is a  Generic System Image (GSI) built for Project Treble compatible devices. ",
-        "stars": 19,
-        "updated_at": "2026-12-25T16:44:16Z",
+        "stars": 20,
+        "updated_at": "2026-12-26T02:30:26Z",
         "url": "https://github.com/amintum/BestGSI",
         "releases_url": "https://github.com/amintum/BestGSI/releases"
+    },
+    {
+        "name": "DSU-Next",
+        "full_name": "OhMyDitzzy/DSU-Next",
+        "description": "Install a custom Generic System Image with Android's DSU feature",
+        "stars": 8,
+        "updated_at": "2026-12-26T00:11:17Z",
+        "url": "https://github.com/OhMyDitzzy/DSU-Next",
+        "releases_url": "https://github.com/OhMyDitzzy/DSU-Next/releases"
     },
     {
         "name": "super-patch-action",
@@ -34,15 +43,6 @@
         "updated_at": "2026-12-21T18:24:43Z",
         "url": "https://github.com/DarkMorpheus-pc/aosp-vanilla-gsi",
         "releases_url": "https://github.com/DarkMorpheus-pc/aosp-vanilla-gsi/releases"
-    },
-    {
-        "name": "DSU-Next",
-        "full_name": "OhMyDitzzy/DSU-Next",
-        "description": "Install a custom Generic System Image with Android's DSU feature",
-        "stars": 7,
-        "updated_at": "2026-12-21T06:49:44Z",
-        "url": "https://github.com/OhMyDitzzy/DSU-Next",
-        "releases_url": "https://github.com/OhMyDitzzy/DSU-Next/releases"
     },
     {
         "name": "Treble-Info",
