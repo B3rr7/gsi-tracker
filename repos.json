@@ -1,5 +1,23 @@
 [
     {
+        "name": "Treble-Info",
+        "full_name": "muhammadbahaa2001/Treble-Info",
+        "description": "TrebleInfo is an Android app that shows whether your device supports Project Treble (aka GSI, or Generic System Images), dynamic partitions, and seamless updates. It's great for quickly checking compatibility for custom ROMs.",
+        "stars": 27,
+        "updated_at": "2026-12-26T19:16:44Z",
+        "url": "https://github.com/muhammadbahaa2001/Treble-Info",
+        "releases_url": "https://github.com/muhammadbahaa2001/Treble-Info/releases"
+    },
+    {
+        "name": "mysticgsi",
+        "full_name": "MysticGSI/mysticgsi",
+        "description": "A tool to build a Generic System Image from (almost) any stock firmware",
+        "stars": 305,
+        "updated_at": "2026-12-26T18:01:58Z",
+        "url": "https://github.com/MysticGSI/mysticgsi",
+        "releases_url": "https://github.com/MysticGSI/mysticgsi/releases"
+    },
+    {
         "name": "BestGSI",
         "full_name": "amintum/BestGSI",
         "description": "BestGSI is a  Generic System Image (GSI) built for Project Treble compatible devices. ",
@@ -27,15 +45,6 @@
         "releases_url": "https://github.com/MizProject/super-patch-action/releases"
     },
     {
-        "name": "mysticgsi",
-        "full_name": "MysticGSI/mysticgsi",
-        "description": "A tool to build a Generic System Image from (almost) any stock firmware",
-        "stars": 304,
-        "updated_at": "2026-12-25T00:26:28Z",
-        "url": "https://github.com/MysticGSI/mysticgsi",
-        "releases_url": "https://github.com/MysticGSI/mysticgsi/releases"
-    },
-    {
         "name": "aosp-vanilla-gsi",
         "full_name": "DarkMorpheus-pc/aosp-vanilla-gsi",
         "description": "Android 17 (AOSP) Generic System Image (GSI) built from official Google sources.",
@@ -43,15 +52,6 @@
         "updated_at": "2026-12-21T18:24:43Z",
         "url": "https://github.com/DarkMorpheus-pc/aosp-vanilla-gsi",
         "releases_url": "https://github.com/DarkMorpheus-pc/aosp-vanilla-gsi/releases"
-    },
-    {
-        "name": "Treble-Info",
-        "full_name": "muhammadbahaa2001/Treble-Info",
-        "description": "TrebleInfo is an Android app that shows whether your device supports Project Treble (aka GSI, or Generic System Images), dynamic partitions, and seamless updates. It's great for quickly checking compatibility for custom ROMs.",
-        "stars": 26,
-        "updated_at": "2026-12-09T11:39:35Z",
-        "url": "https://github.com/muhammadbahaa2001/Treble-Info",
-        "releases_url": "https://github.com/muhammadbahaa2001/Treble-Info/releases"
     },
     {
         "name": "BlacksmithOS",
