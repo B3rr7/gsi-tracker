@@ -1,5 +1,14 @@
 [
     {
+        "name": "BestGSI",
+        "full_name": "amintum/BestGSI",
+        "description": "BestGSI is a  Generic System Image (GSI) built for Project Treble compatible devices. ",
+        "stars": 21,
+        "updated_at": "2026-12-27T06:52:01Z",
+        "url": "https://github.com/amintum/BestGSI",
+        "releases_url": "https://github.com/amintum/BestGSI/releases"
+    },
+    {
         "name": "Treble-Info",
         "full_name": "muhammadbahaa2001/Treble-Info",
         "description": "TrebleInfo is an Android app that shows whether your device supports Project Treble (aka GSI, or Generic System Images), dynamic partitions, and seamless updates. It's great for quickly checking compatibility for custom ROMs.",
@@ -16,15 +25,6 @@
         "updated_at": "2026-12-26T18:01:58Z",
         "url": "https://github.com/MysticGSI/mysticgsi",
         "releases_url": "https://github.com/MysticGSI/mysticgsi/releases"
-    },
-    {
-        "name": "BestGSI",
-        "full_name": "amintum/BestGSI",
-        "description": "BestGSI is a  Generic System Image (GSI) built for Project Treble compatible devices. ",
-        "stars": 20,
-        "updated_at": "2026-12-26T02:30:26Z",
-        "url": "https://github.com/amintum/BestGSI",
-        "releases_url": "https://github.com/amintum/BestGSI/releases"
     },
     {
         "name": "DSU-Next",
