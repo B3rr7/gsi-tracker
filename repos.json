@@ -1,5 +1,14 @@
 [
     {
+        "name": "treble_app",
+        "full_name": "phhusson/treble_app",
+        "description": "An app which will do various stuff for Treble ROMs",
+        "stars": 83,
+        "updated_at": "2026-12-28T00:36:38Z",
+        "url": "https://github.com/phhusson/treble_app",
+        "releases_url": "https://github.com/phhusson/treble_app/releases"
+    },
+    {
         "name": "BestGSI",
         "full_name": "amintum/BestGSI",
         "description": "BestGSI is a  Generic System Image (GSI) built for Project Treble compatible devices. ",
@@ -70,15 +79,6 @@
         "updated_at": "2026-09-17T09:44:36Z",
         "url": "https://github.com/tosasitill/Erfan-GSI",
         "releases_url": "https://github.com/tosasitill/Erfan-GSI/releases"
-    },
-    {
-        "name": "treble_app",
-        "full_name": "phhusson/treble_app",
-        "description": "An app which will do various stuff for Treble ROMs",
-        "stars": 82,
-        "updated_at": "2026-09-17T05:10:50Z",
-        "url": "https://github.com/phhusson/treble_app",
-        "releases_url": "https://github.com/phhusson/treble_app/releases"
     },
     {
         "name": "treble_app_own",
