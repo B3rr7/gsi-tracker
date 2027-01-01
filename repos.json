@@ -1,5 +1,14 @@
 [
     {
+        "name": "mysticgsi",
+        "full_name": "MysticGSI/mysticgsi",
+        "description": "A tool to build a Generic System Image from (almost) any stock firmware",
+        "stars": 312,
+        "updated_at": "2027-01-01T15:03:36Z",
+        "url": "https://github.com/MysticGSI/mysticgsi",
+        "releases_url": "https://github.com/MysticGSI/mysticgsi/releases"
+    },
+    {
         "name": "Treble-Info",
         "full_name": "muhammadbahaa2001/Treble-Info",
         "description": "TrebleInfo is an Android app that shows whether your device supports Project Treble (aka GSI, or Generic System Images), dynamic partitions, and seamless updates. It's great for quickly checking compatibility for custom ROMs.",
@@ -7,15 +16,6 @@
         "updated_at": "2027-01-01T01:34:59Z",
         "url": "https://github.com/muhammadbahaa2001/Treble-Info",
         "releases_url": "https://github.com/muhammadbahaa2001/Treble-Info/releases"
-    },
-    {
-        "name": "mysticgsi",
-        "full_name": "MysticGSI/mysticgsi",
-        "description": "A tool to build a Generic System Image from (almost) any stock firmware",
-        "stars": 312,
-        "updated_at": "2026-12-31T14:11:51Z",
-        "url": "https://github.com/MysticGSI/mysticgsi",
-        "releases_url": "https://github.com/MysticGSI/mysticgsi/releases"
     },
     {
         "name": "treble_app",
