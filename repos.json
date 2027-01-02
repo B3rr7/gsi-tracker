@@ -1,5 +1,14 @@
 [
     {
+        "name": "BestGSI",
+        "full_name": "amintum/BestGSI",
+        "description": "BestGSI is a Zero Bloat Generic System Image (GSI) built for Project Treble compatible devices. ",
+        "stars": 21,
+        "updated_at": "2027-01-02T11:41:05Z",
+        "url": "https://github.com/amintum/BestGSI",
+        "releases_url": "https://github.com/amintum/BestGSI/releases"
+    },
+    {
         "name": "mysticgsi",
         "full_name": "MysticGSI/mysticgsi",
         "description": "A tool to build a Generic System Image from (almost) any stock firmware",
@@ -25,15 +34,6 @@
         "updated_at": "2026-12-28T00:36:38Z",
         "url": "https://github.com/phhusson/treble_app",
         "releases_url": "https://github.com/phhusson/treble_app/releases"
-    },
-    {
-        "name": "BestGSI",
-        "full_name": "amintum/BestGSI",
-        "description": "BestGSI is a  Generic System Image (GSI) built for Project Treble compatible devices. ",
-        "stars": 21,
-        "updated_at": "2026-12-27T06:52:01Z",
-        "url": "https://github.com/amintum/BestGSI",
-        "releases_url": "https://github.com/amintum/BestGSI/releases"
     },
     {
         "name": "DSU-Next",
